@@ -56,8 +56,11 @@ Capstone Project/
 ├── exported_countries.csv   # Generated CSV export from API data
 ├── population_vs_area.png   # Generated Matplotlib scatter plot
 ├── requirements.txt         # External Python dependencies
+├── .gitignore               # Excludes venv/ and Python cache files from Git
 └── README.md                # Project documentation and instructions
 ```
+
+> **Note on `.gitignore`:** The `.gitignore` file excludes `venv/`, `__pycache__/`, and `*.pyc` from Git so that machine-specific virtual environments and bytecode caches are not committed to the repository. Anyone cloning this repository should create their own virtual environment using the setup steps below.
 
 ---
 
